@@ -13,6 +13,7 @@
       font-family: 'Poppins', sans-serif;
       text-align: center;
       overflow-x: hidden;
+      line-height: 1.5;
     }
     header {
       padding: 2rem 1rem;
@@ -24,23 +25,25 @@
       object-fit: cover;
       box-shadow: 0 0 20px rgba(255,215,0,0.6);
       margin-bottom: 1rem;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
     }
     h1 {
       font-size: 3.5rem;
       color: #FFD700;
-      margin-bottom: 1rem;
+      margin-bottom: 0.25rem;
       text-shadow: 0 0 10px rgba(255,215,0,0.6);
     }
     h2 {
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       color: #fff;
-      margin-bottom: 1rem;
+      margin-bottom: 0.5rem;
     }
     p.intro {
-      font-size: 1.2rem;
-      max-width: 700px;
-      margin: 0 auto 2rem;
-      line-height: 1.6;
+      font-size: 1.05rem;
+      max-width: 750px;
+      margin: 0.5rem auto 1.5rem;
       color: #dcdcdc;
     }
     .buttons {
@@ -48,7 +51,7 @@
       gap: 1rem;
       justify-content: center;
       flex-wrap: wrap;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
     .btn {
       text-decoration: none;
@@ -66,33 +69,32 @@
     }
     /* CA copy box */
     .ca-box {
-      margin: 2rem auto;
+      margin: 1.25rem auto;
       background: #1a1a1a;
       border: 1px solid #FFD700;
-      padding: 1rem 1.5rem;
+      padding: 0.9rem 1.25rem;
       border-radius: 12px;
       display: inline-block;
       cursor: pointer;
       user-select: none;
       color: #FFD700;
       font-weight: 600;
-      transition: 0.3s;
+      transition: 0.25s;
+      max-width: 95%;
+      overflow-wrap: anywhere;
     }
-    .ca-box:hover {
-      background: #FFD700;
-      color: #000;
-    }
+    .ca-box:hover { background: #FFD700; color: #000; }
 
     /* Chart Section */
     .chart-section {
       background: #111;
-      padding: 4rem 1rem;
+      padding: 3rem 1rem;
       text-align: center;
     }
     .chart-section h2 {
       color: #FFD700;
-      margin-bottom: 2rem;
-      font-size: 2rem;
+      margin-bottom: 1.25rem;
+      font-size: 1.6rem;
     }
     .chart-container {
       max-width: 1000px;
@@ -100,63 +102,131 @@
       overflow: hidden;
       border-radius: 12px;
     }
-    iframe {
-      border: none;
-      width: 100%;
-      height: 600px;
-      border-radius: 12px;
-    }
+    iframe { border: none; width: 100%; height: 520px; border-radius: 12px; }
 
+    /* Features */
     section.features {
       background: #0b0b0b;
-      padding: 4rem 1rem;
+      padding: 3rem 1rem;
     }
     ul.features-list {
       list-style: none;
       max-width: 900px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
     }
     ul.features-list li {
       background: #1a1a1a;
-      padding: 2rem;
+      padding: 1.25rem;
       border-radius: 10px;
       text-align: left;
-      border: 1px solid rgba(255,215,0,0.1);
+      border: 1px solid rgba(255,215,0,0.06);
     }
     ul.features-list li h3 {
-      font-size: 1.4rem;
+      font-size: 1.1rem;
       color: #FFD700;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
     }
-    ul.features-list li p {
-      font-size: 1rem;
-      color: #ccc;
-      line-height: 1.5;
+    ul.features-list li p { font-size: 0.95rem; color: #ccc; }
+
+    /* Tokenomics */
+    .tokenomics {
+      background: linear-gradient(180deg,#0f0f0f,#0b0b0b);
+      padding: 3rem 1rem;
+      text-align: center;
     }
+    .tokenomics h2 { color: #FFD700; margin-bottom: 1rem; font-size: 1.6rem; }
+    .tok-grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 1rem;
+      align-items: start;
+    }
+    .tok-card {
+      background: #141414;
+      padding: 1rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255,215,0,0.06);
+      text-align: left;
+    }
+    .tok-card h4 { color: #FFD700; font-size: 0.95rem; margin-bottom: 0.5rem; }
+    .tok-card p { color: #ddd; font-size: 0.95rem; }
+
+    /* Allocation bar */
+    .alloc {
+      margin-top: 1.25rem;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+    .bar {
+      height: 28px;
+      background: #1a1a1a;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(255,215,0,0.06);
+    }
+    .seg {
+      height: 100%;
+      display: inline-block;
+    }
+    .seg.team { background: linear-gradient(90deg,#ffd27a,#ffb347); width: 15%; }
+    .seg.liquidity { background: linear-gradient(90deg,#ffe7a3,#ffd27a); width: 30%; }
+    .seg.marketing { background: linear-gradient(90deg,#ffd27a,#ffdb9b); width: 10%; }
+    .seg.community { background: linear-gradient(90deg,#ffd27a,#fff1b8); width: 30%; }
+    .seg.burn { background: linear-gradient(90deg,#f2c94c,#e6b800); width: 15%; }
+
+    .alloc-legend {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 0.75rem;
+    }
+    .legend-item {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      color: #ddd;
+      font-size: 0.9rem;
+    }
+    .legend-swatch {
+      width: 14px; height: 14px; border-radius: 3px;
+      box-shadow: 0 0 6px rgba(255,215,0,0.08);
+    }
+    .sw-team { background: linear-gradient(90deg,#ffd27a,#ffb347); }
+    .sw-liq { background: linear-gradient(90deg,#ffe7a3,#ffd27a); }
+    .sw-mark { background: linear-gradient(90deg,#ffd27a,#ffdb9b); }
+    .sw-comm { background: linear-gradient(90deg,#ffd27a,#fff1b8); }
+    .sw-burn { background: linear-gradient(90deg,#f2c94c,#e6b800); }
+
     footer {
       padding: 2rem 1rem;
       font-size: 0.9rem;
       color: #777;
     }
+
+    /* small screens */
     @media (max-width: 768px) {
-      h1 { font-size: 2.5rem; }
-      h2 { font-size: 1.4rem; }
+      h1 { font-size: 2.25rem; }
+      h2 { font-size: 1.2rem; }
+      iframe { height: 420px; }
     }
   </style>
 </head>
 <body>
   <header>
-    <!-- 🖼️ Top Image -->
+    <!-- Top Image -->
     <img src="queen-beelana-banner.jpg" alt="Queen ₿EELANA Logo" class="hero-image">
 
     <h1>👑 Queen ₿EELANA 🐝</h1>
     <h2>The Hive of Royalty on Solana</h2>
     <p class="intro">
-      Queen ₿EELANA ($BEELANA) isn’t just a meme coin — it’s a movement of beauty, empowerment, and blockchain power.  
-      The Queen Bee leads her hive with grace, wisdom, and unstoppable energy on Solana’s lightning-fast network.
+      Queen ₿EELANA ($BEELANA) blends beauty, power, and community on Solana. Join the hive — a movement of art, empowerment and decentralized fun.
     </p>
 
     <div class="buttons">
@@ -164,48 +234,146 @@
       <a class="btn" href="https://twitter.com/Queen4sol" target="_blank">Follow X 🐦</a>
     </div>
 
-    <!-- 🧾 Contract Address -->
-    
+    <!-- Contract Address (click to copy) -->
+    <div class="ca-box" onclick="copyCA()" title="Click to copy">
+      CA: FfNtFHVv6j7urLDwYEeTYHFFjurzaiXHUrEuAxDPpump
+    </div>
   </header>
 
-  <!-- 📈 Live Chart Section -->
+  <!-- Live Chart -->
   <section class="chart-section">
     <h2>📈 Live Price Chart</h2>
     <div class="chart-container">
-      
+      <iframe
+        src="https://dexscreener.com/solana/FfNtFHVv6j7urLDwYEeTYHFFjurzaiXHUrEuAxDPpump?embed=1&theme=dark"
+        allowfullscreen>
+      </iframe>
     </div>
   </section>
 
-  <!-- 🐝 Features -->
+  <!-- Features -->
   <section class="features">
-    <h2>Why Join the Hive?</h2>
+    <h2 style="color:#FFD700; margin-bottom:1rem;">Why Join the Hive?</h2>
     <ul class="features-list">
       <li>
         <h3>Regal Energy</h3>
-        <p>Queen ₿EELANA represents power, beauty, and leadership — ruling the Solana blockchain with grace and confidence.</p>
+        <p>Queen ₿EELANA represents power, beauty, and leadership — ruling the Solana blockchain with style and purpose.</p>
       </li>
       <li>
         <h3>Built on Solana</h3>
-        <p>Experience lightning-fast, low-cost transactions while keeping things decentralized and eco-friendly.</p>
+        <p>Lightning-fast, low-cost transactions while maintaining decentralization and efficiency.</p>
       </li>
       <li>
         <h3>Community Hive</h3>
-        <p>Our hive thrives on unity and laughter. Every holder is part of the royal family — buzzing towards the moon together. 🌕</p>
+        <p>Our hive thrives on unity — holders support growth through collaboration, events, and rewards.</p>
       </li>
       <li>
         <h3>The Royal Vision</h3>
-        <p>More than a meme — it’s a movement merging art, empowerment, and decentralized fun under one crown. 👑</p>
+        <p>More than a meme: art, empowerment, and community-first initiatives under one crown.</p>
       </li>
     </ul>
+  </section>
+
+  <!-- Tokenomics -->
+  <section class="tokenomics">
+    <h2>💠 Tokenomics</h2>
+    <div class="tok-grid">
+      <div class="tok-card">
+        <h4>Total Supply</h4>
+        <p id="totalSupply">1,000,000,000 $BEELANA</p>
+      </div>
+      <div class="tok-card">
+        <h4>Circulating Supply</h4>
+        <p id="circulating">600,000,000 $BEELANA</p>
+      </div>
+      <div class="tok-card">
+        <h4>Initial Liquidity</h4>
+        <p id="liquidity">30% of supply (locked)</p>
+      </div>
+      <div class="tok-card">
+        <h4>Burn</h4>
+        <p id="burn">15% permanently burned</p>
+      </div>
+      <div class="tok-card">
+        <h4>Team / Dev</h4>
+        <p id="team">15% (vested)</p>
+      </div>
+      <div class="tok-card">
+        <h4>Marketing</h4>
+        <p id="marketing">10% (growth & partnerships)</p>
+      </div>
+      <div class="tok-card">
+        <h4>Community Rewards</h4>
+        <p id="community">20% (airdrops, staking, events)</p>
+      </div>
+      <div class="tok-card">
+        <h4>Tax</h4>
+        <p id="tax">Buy: 0% • Sell: 0% (editable)</p>
+      </div>
+    </div>
+
+    <!-- Allocation Bar -->
+    <div class="alloc" aria-hidden="true">
+      <div class="bar" title="Allocation visualization">
+        <span class="seg team" style="width:15%"></span>
+        <span class="seg liquidity" style="width:30%"></span>
+        <span class="seg marketing" style="width:10%"></span>
+        <span class="seg community" style="width:30%"></span>
+        <span class="seg burn" style="width:15%"></span>
+      </div>
+
+      <div class="alloc-legend">
+        <div class="legend-item"><span class="legend-swatch sw-team"></span> Team 15%</div>
+        <div class="legend-item"><span class="legend-swatch sw-liq"></span> Liquidity 30%</div>
+        <div class="legend-item"><span class="legend-swatch sw-mark"></span> Marketing 10%</div>
+        <div class="legend-item"><span class="legend-swatch sw-comm"></span> Community 30%</div>
+        <div class="legend-item"><span class="legend-swatch sw-burn"></span> Burn 15%</div>
+      </div>
+    </div>
+
+    <p style="margin-top:1rem; color:#ccc; max-width:900px; margin-left:auto; margin-right:auto;">
+      *All percentages are editable placeholders. Update the values above to match your final distribution and legal disclosures.*
+    </p>
   </section>
 
   <footer>© 2025 Queen ₿EELANA — Where Beauty Reigns & The Hive Thrives 🐝💛</footer>
 
   <script>
     function copyCA() {
-      const ca = "6VqRhGmxG2zLvmQwmsGMPPcv3hop8Rsp1U2ky1oYpump";
-      navigator.clipboard.writeText(ca);
-      alert("Contract Address copied!");
+      const ca = "FfNtFHVv6j7urLDwYEeTYHFFjurzaiXHUrEuAxDPpump";
+      navigator.clipboard.writeText(ca).then(() => {
+        // small toast instead of alert
+        const original = document.querySelector('.ca-box').textContent;
+        document.querySelector('.ca-box').textContent = "Copied! " + ca;
+        setTimeout(() => document.querySelector('.ca-box').textContent = "CA: " + ca, 1800);
+      });
+    }
+
+    // OPTIONAL: small helper to update tokenomics values via JS (example)
+    // You can call updateTokenomics({...}) from console or another script to change values dynamically.
+    function updateTokenomics(vals = {}) {
+      if (vals.totalSupply) document.getElementById('totalSupply').textContent = vals.totalSupply;
+      if (vals.circulating) document.getElementById('circulating').textContent = vals.circulating;
+      if (vals.liquidity) document.getElementById('liquidity').textContent = vals.liquidity;
+      if (vals.burn) document.getElementById('burn').textContent = vals.burn;
+      if (vals.team) document.getElementById('team').textContent = vals.team;
+      if (vals.marketing) document.getElementById('marketing').textContent = vals.marketing;
+      if (vals.community) document.getElementById('community').textContent = vals.community;
+      if (vals.tax) document.getElementById('tax').textContent = vals.tax;
+      // update allocation bar widths if provided (expects object with percentages)
+      if (vals.alloc && typeof vals.alloc === 'object') {
+        const { team, liquidity, marketing, community, burn } = vals.alloc;
+        const sTeam = document.querySelector('.seg.team');
+        const sLiq = document.querySelector('.seg.liquidity');
+        const sMark = document.querySelector('.seg.marketing');
+        const sComm = document.querySelector('.seg.community');
+        const sBurn = document.querySelector('.seg.burn');
+        if (sTeam && team) sTeam.style.width = team + '%';
+        if (sLiq && liquidity) sLiq.style.width = liquidity + '%';
+        if (sMark && marketing) sMark.style.width = marketing + '%';
+        if (sComm && community) sComm.style.width = community + '%';
+        if (sBurn && burn) sBurn.style.width = burn + '%';
+      }
     }
   </script>
 </body>
